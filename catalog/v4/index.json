@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "generatedAt": "2026-12-01T02:49:34.0995109+00:00",
+  "generatedAt": "2026-12-01T21:09:20.1484977+00:00",
   "entries": [
     {
       "id": "queenofpain_purple",
@@ -1548,6 +1548,22 @@
       "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crees_radiant_warcraft_3/20261109_025406_crees.radiant.warcraft.3.jpg",
       "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crees_radiant_warcraft_3/20261109_025406_crees.radiant.warcraft.3.zip",
       "publishedAt": "2026-11-09T06:54:06+00:00"
+    },
+    {
+      "id": "sexy_megakills",
+      "name": "sexy megakills",
+      "description": "megakills sexy",
+      "kind": "other",
+      "tags": [
+        "megakills"
+      ],
+      "version": "1.0",
+      "size": 2364194,
+      "sha256": "3f0b796d7ce59e5b0cc51d0ce06344de0bf7f8b660baeb9393a5aed9cebcb21b",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/sexy_megakills-448021c0.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_sexy_megakills_1.0/sexy.megakills.png",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_sexy_megakills_1.0/sexy.megakills.zip",
+      "publishedAt": "2026-12-01T21:09:20.1484977+00:00"
     }
   ]
 }
