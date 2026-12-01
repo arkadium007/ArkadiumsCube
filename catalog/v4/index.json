@@ -1,0 +1,1553 @@
+{
+  "schema": 4,
+  "generatedAt": "2026-12-01T02:49:34.0995109+00:00",
+  "entries": [
+    {
+      "id": "queenofpain_purple",
+      "name": "Queenofpain purple",
+      "description": "queen purple by darkness",
+      "kind": "hero",
+      "hero": "npc_dota_hero_queenofpain",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 23771412,
+      "sha256": "8e3fc483f83b3935b3ea69240646ba48ba56330cd5194549c23effd5efa8ed08",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/queenofpain_purple-542cef60.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_queenofpain_purple/20261002_225356_Queenofpain.purple.png",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_queenofpain_purple/20261002_225356_Queenofpain.purple.zip",
+      "publishedAt": "2026-10-03T02:53:57+00:00"
+    },
+    {
+      "id": "zeus_arcano",
+      "name": "zeus arcano",
+      "description": "zeus arcano\u002Binmortales",
+      "kind": "hero",
+      "hero": "npc_dota_hero_zuus",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 13647658,
+      "sha256": "a8032eaf22ba651cc8c6ef3e68f05098c88f9d1bf5415592b665a0b82d9620c3",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/zeus_arcano-5fe0c836.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_zeus_arcano/20261002_230638_zeus.arcano.png",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_zeus_arcano/20261002_230638_zeus.arcano.zip",
+      "publishedAt": "2026-10-03T03:06:39+00:00"
+    },
+    {
+      "id": "oracle_automata",
+      "name": "Oracle automata",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_oracle",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 24665610,
+      "sha256": "417c143f39b26dad6a836b55fafa615bd528eb2165cf98134b13145dc0a6e673",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/oracle_automata-dad14423.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_oracle_automata/20261003_143357_Oracle.automata.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_oracle_automata/20261003_143357_Oracle.automata.zip",
+      "publishedAt": "2026-10-03T18:33:58+00:00"
+    },
+    {
+      "id": "antimage_woman_persona",
+      "name": "Antimage woman persona",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_antimage",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 19568862,
+      "sha256": "a07ca2539ee2695fba261d77a7c3e33c7fe8c1cb1e49d2614886cff194ec7693",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/antimage_woman_persona-b8dc49f4.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_antimage_woman_persona/20261003_143404_Antimage.woman.persona.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_antimage_woman_persona/20261003_143404_Antimage.woman.persona.zip",
+      "publishedAt": "2026-10-03T18:34:05+00:00"
+    },
+    {
+      "id": "axe_automata",
+      "name": "Axe automata",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_axe",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 14870927,
+      "sha256": "1a7dbf6cf26181ed7a7296d00d8c8b000a8023f5f9427c09baf327fff1f27ff7",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/axe_automata-1706e336.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_axe_automata/20261003_143409_Axe.automata.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_axe_automata/20261003_143409_Axe.automata.zip",
+      "publishedAt": "2026-10-03T18:34:10+00:00"
+    },
+    {
+      "id": "bristleback_automata",
+      "name": "Bristleback automata",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_bristleback",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 14891918,
+      "sha256": "d836af0ea70912d3ab0e5e735545a6da29d4f1adc8f299bae59c8497dbf48045",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/bristleback_automata-4b637f1c.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_bristleback_automata/20261003_143414_Bristleback.automata.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_bristleback_automata/20261003_143414_Bristleback.automata.zip",
+      "publishedAt": "2026-10-03T18:34:15+00:00"
+    },
+    {
+      "id": "crystal_persona_normal",
+      "name": "crystal persona normal",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_crystal_maiden",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 29242244,
+      "sha256": "5729877b8b0ea8c8cf8159020c6576fc7bfe60073257d61e7ab48fa0cb294878",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/crystal_persona_normal-dbb98749.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crystal_persona_normal/20261003_143419_crystal.persona.normal.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crystal_persona_normal/20261003_143419_crystal.persona.normal.zip",
+      "publishedAt": "2026-10-03T18:34:19+00:00"
+    },
+    {
+      "id": "dragon_knight_persona",
+      "name": "Dragon Knight persona",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_dragon_knight",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 27416629,
+      "sha256": "89f1dabb2e378699b2cb498ddb75cef629cd196dd7ed4a549f18b0fecf13c8c4",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/dragon_knight_persona-3fc9ed5b.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_dragon_knight_persona/20261003_143425_Dragon.Knight.persona.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_dragon_knight_persona/20261003_143425_Dragon.Knight.persona.zip",
+      "publishedAt": "2026-10-03T18:34:26+00:00"
+    },
+    {
+      "id": "invoker_persona_normal",
+      "name": "Invoker persona normal",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_invoker",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 21363899,
+      "sha256": "e3bae8c22c9430b501a68edea18e879e57eb9a622aefd6617937adaba2c958d8",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/invoker_persona_normal-f716862b.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_invoker_persona_normal/20261003_143431_Invoker.persona.normal.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_invoker_persona_normal/20261003_143431_Invoker.persona.normal.zip",
+      "publishedAt": "2026-10-03T18:34:32+00:00"
+    },
+    {
+      "id": "legion_commander_automata",
+      "name": "Legion Commander automata",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_legion_commander",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 14488495,
+      "sha256": "00397a06460ee5d177fd645c1bb828084806a5f79d3e9572d1192ef4657d1ece",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/legion_commander_automata-28c04abc.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_legion_commander_automata/20261003_143437_Legion.Commander.automata.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_legion_commander_automata/20261003_143437_Legion.Commander.automata.zip",
+      "publishedAt": "2026-10-03T18:34:38+00:00"
+    },
+    {
+      "id": "mirana_persona",
+      "name": "mirana persona",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_mirana",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 34074155,
+      "sha256": "7fe1f6bf3224f87ccf17cf3fd1fac21f34cc9d23c6e3bf6952490a804d10993e",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/mirana_persona-29e31208.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_mirana_persona/20261003_143441_mirana.persona.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_mirana_persona/20261003_143441_mirana.persona.zip",
+      "publishedAt": "2026-10-03T18:34:42+00:00"
+    },
+    {
+      "id": "morphling_automata",
+      "name": "Morphling automata",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_morphling",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 17707686,
+      "sha256": "58dcc718890a6aa2bbdd00952f8d1a52ead7194f290d6038b81e27492ca95c4f",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/morphling_automata-dfbc2b3f.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_morphling_automata/20261003_143449_Morphling.automata.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_morphling_automata/20261003_143449_Morphling.automata.zip",
+      "publishedAt": "2026-10-03T18:34:49+00:00"
+    },
+    {
+      "id": "pudge_persona_normal",
+      "name": "Pudge persona normal",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_pudge",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 48548261,
+      "sha256": "42bf4a1d5e2843a40bca0d51fa133748c77f791d2f8ad19100ac90b540b13f56",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/pudge_persona_normal-b884d27d.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_persona_normal/20261003_143453_Pudge.persona.normal.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_persona_normal/20261003_143453_Pudge.persona.normal.zip",
+      "publishedAt": "2026-10-03T18:34:54+00:00"
+    },
+    {
+      "id": "phantom_assassin_persona",
+      "name": "Phantom Assassin persona",
+      "description": "item persona by skinchanger",
+      "kind": "hero",
+      "hero": "npc_dota_hero_phantom_assassin",
+      "tags": [
+        "persona"
+      ],
+      "version": "1.0",
+      "size": 45732050,
+      "sha256": "d2e9101a2a893fa844528b482cfd6ec63db61b0cb177f81684903395a2dd7717",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/phantom_assassin_persona-497491e7.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_assassin_persona/20261003_143503_Phantom.Assassin.persona.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_assassin_persona/20261003_143503_Phantom.Assassin.persona.zip",
+      "publishedAt": "2026-10-03T18:35:04+00:00"
+    },
+    {
+      "id": "monkey_king_arcano_base_blanco",
+      "name": "Monkey King arcano base blanco",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_monkey_king",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 39524747,
+      "sha256": "1a749a7225ec9a974b6349356ed46bc4c34df469bbfb0019860999cdcd52c5c8",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/monkey_king_arcano_base_blanco-4e418b97.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_monkey_king_arcano_base_blanco/20261003_153030_Monkey.King.arcano.base.blanco.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_monkey_king_arcano_base_blanco/20261003_160238_Monkey.King.arcano.base.blanco.zip",
+      "publishedAt": "2026-10-03T19:30:31+00:00"
+    },
+    {
+      "id": "lina_arcano_base",
+      "name": "Lina arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_lina",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 6760089,
+      "sha256": "2cd89f67482fb54794c669716d8edaf5cf3f3e6522330613ee6fbfaee8d07031",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/lina_arcano_base-cd4e4b03.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_lina_arcano_base/20261003_153040_Lina.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_lina_arcano_base/20261003_160245_Lina.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:30:40+00:00"
+    },
+    {
+      "id": "legion_commander_arcano_base",
+      "name": "Legion Commander arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_legion_commander",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 9271875,
+      "sha256": "e26c25f29c77ba24ad71605e7215c30f7019f802a5198907f582bf30b8549dc1",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/legion_commander_arcano_base-93b8ebb2.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_legion_commander_arcano_base/20261003_153043_Legion.Commander.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_legion_commander_arcano_base/20261003_160247_Legion.Commander.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:30:44+00:00"
+    },
+    {
+      "id": "juggernaut_arcano_base_rojo",
+      "name": "Juggernaut arcano base rojo",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_juggernaut",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 14383469,
+      "sha256": "cd5f99e03a42c3eb926c64443d60939e4cf278424787622f6eb72140c5389ca5",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/juggernaut_arcano_base_rojo-8eab021c.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_juggernaut_arcano_base_rojo/20261003_153047_Juggernaut.arcano.base.rojo.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_juggernaut_arcano_base_rojo/20261003_160249_Juggernaut.arcano.base.rojo.zip",
+      "publishedAt": "2026-10-03T19:30:47+00:00"
+    },
+    {
+      "id": "faceless_void_arcano_base",
+      "name": "Faceless Void arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_faceless_void",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 22777678,
+      "sha256": "5623691a12abddac6cdf7032244fc2445f651f83afddcb7bab8a2a218b2cd5db",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/faceless_void_arcano_base-3ddc2ffc.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_faceless_void_arcano_base/20261003_153051_Faceless.Void.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_faceless_void_arcano_base/20261003_160252_Faceless.Void.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:30:51+00:00"
+    },
+    {
+      "id": "earthshaker_arcano_base_rojo",
+      "name": "Earthshaker arcano base rojo",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_earthshaker",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 26221098,
+      "sha256": "ec547fefba46468317e53450d00d9f81dd051f4389db3d68a139bb045390072b",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/earthshaker_arcano_base_rojo-fa9880ce.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_earthshaker_arcano_base_rojo_/20261003_153056_Earthshaker.arcano.base.rojo.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_earthshaker_arcano_base_rojo_/20261003_160256_Earthshaker.arcano.base.rojo.zip",
+      "publishedAt": "2026-10-03T19:30:57+00:00"
+    },
+    {
+      "id": "drow_arcano_base",
+      "name": "Drow arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_drow_ranger",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 75896980,
+      "sha256": "8a7a8e7100d7f7e759518c39d2d6656026028ebde95d71976ad5b61418b7629d",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/drow_arcano_base-881aaadd.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_drow_arcano_base/20261003_153102_Drow.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_drow_arcano_base/20261003_160301_Drow.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:31:03+00:00"
+    },
+    {
+      "id": "crystal_maiden_arcano_base",
+      "name": "Crystal Maiden arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_crystal_maiden",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 14326374,
+      "sha256": "d41fe7f8222ca13a2badd2f717b6d6fcb8ff25976635f1aa879e480d852a0389",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/crystal_maiden_arcano_base-58183df3.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crystal_maiden_arcano_base/20261003_153115_Crystal.Maiden.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crystal_maiden_arcano_base/20261003_160052_Crystal.Maiden.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:31:16+00:00"
+    },
+    {
+      "id": "zeus_arcano_base",
+      "name": "zeus arcano base",
+      "description": "arcano base \u002B inmortal para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_zuus",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 17897309,
+      "sha256": "fc462c93392e63c87334bea3be1f27aea29397dfc65393a7c0f6dcbf6f2072a5",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/zeus_arcano_base-cdc1fd53.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_zeus_arcano_base/20261003_153119_zeus.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_zeus_arcano_base/20261003_160056_zeus.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:31:20+00:00"
+    },
+    {
+      "id": "wk_arcano_base_hueso",
+      "name": "wk  arcano base hueso",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_skeleton_king",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 9821294,
+      "sha256": "973d017854fa25774a59bfe4c6c5b0e536f6712713cd09e7c81fa88eaefc62ed",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/wk_arcano_base_hueso-ec4ee3a3.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_wk__arcano_base_hueso/20261003_153123_wk.arcano.base.hueso.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_wk__arcano_base_hueso/20261003_160100_wk.arcano.base.hueso.zip",
+      "publishedAt": "2026-10-03T19:31:24+00:00"
+    },
+    {
+      "id": "wisp_io_arcano_base",
+      "name": "Wisp io arcano base",
+      "description": "arcano base solo",
+      "kind": "hero",
+      "hero": "npc_dota_hero_wisp",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 12892517,
+      "sha256": "fc31ca6397085acbc912d58101dc4e7634065441c8b18412f31753f7f9a11b8b",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/wisp_io_arcano_base-ae88fc38.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_wisp_io_arcano_base/20261003_153127_Wisp.io.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_wisp_io_arcano_base/20261003_160102_Wisp.io.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:31:28+00:00"
+    },
+    {
+      "id": "windrunner_arcano_base",
+      "name": "Windrunner arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_windrunner",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 25517917,
+      "sha256": "a6933c75f89d159c258a7f06bdfbb6fa6b591eec1e0c4353919f7432adc83275",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/windrunner_arcano_base-9ede33cc.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_windrunner_arcano_base/20261003_153131_Windrunner.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_windrunner_arcano_base/20261003_160105_Windrunner.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:31:32+00:00"
+    },
+    {
+      "id": "vengeful_arcano_base",
+      "name": "vengeful  arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_vengefulspirit",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 52895209,
+      "sha256": "5f8be245469666f6b8cd5826ba5cacb261aba1188881273633ed427272ecd002",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/vengeful_arcano_base-f95e4491.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_vengeful__arcano_base/20261003_153136_vengeful.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_vengeful__arcano_base/20261003_160110_vengeful.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:31:37+00:00"
+    },
+    {
+      "id": "terrorblade_verde_ext",
+      "name": "Terrorblade verde ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21086673,
+      "sha256": "0d7a83cf1752a890d56b9409607cd7f0af30ed0c46c35bfe223c25abf996f74d",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_verde_ext-bda299e1.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_verde_ext/20261003_153147_Terrorblade.verde.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_verde_ext/20261003_160119_Terrorblade.verde.ext.zip",
+      "publishedAt": "2026-10-03T19:31:48+00:00"
+    },
+    {
+      "id": "terrorblade_rosa_ext",
+      "name": "Terrorblade rosa ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21081488,
+      "sha256": "eb5181a247d16abcf1bfc71e601fc46ad604ac7657462398df1dd1b647dded79",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_rosa_ext-57135012.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_rosa_ext/20261003_153153_Terrorblade.rosa.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_rosa_ext/20261003_160123_Terrorblade.rosa.ext.zip",
+      "publishedAt": "2026-10-03T19:31:54+00:00"
+    },
+    {
+      "id": "terrorblade_rosa_bajito_ext",
+      "name": "Terrorblade rosa bajito ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21099689,
+      "sha256": "c19ab5f55e7ea2a7f18f428070c205866d43e99b985e88fcbc00da7ac360d753",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_rosa_bajito_ext-515ecaca.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_rosa_bajito_ext/20261003_153158_Terrorblade.rosa.bajito.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_rosa_bajito_ext/20261003_160127_Terrorblade.rosa.bajito.ext.zip",
+      "publishedAt": "2026-10-03T19:31:59+00:00"
+    },
+    {
+      "id": "terrorblade_rojo_ext",
+      "name": "Terrorblade rojo ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21046082,
+      "sha256": "b4c5de3d7f525436b910da78f34a85ae0df7812f2a7314caa11440f3c7be3164",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_rojo_ext-3934cae2.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_rojo_ext/20261003_153204_Terrorblade.rojo.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_rojo_ext/20261003_160130_Terrorblade.rojo.ext.zip",
+      "publishedAt": "2026-10-03T19:32:05+00:00"
+    },
+    {
+      "id": "terrorblade_naranja_ext",
+      "name": "Terrorblade naranja ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21113384,
+      "sha256": "b9aacd03f8807a115c26040049ebbe674338b496ec32c8aa3b81abd7833ca937",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_naranja_ext-3e86b37f.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_naranja_ext/20261003_153209_Terrorblade.naranja.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_naranja_ext/20261003_160135_Terrorblade.naranja.ext.zip",
+      "publishedAt": "2026-10-03T19:32:10+00:00"
+    },
+    {
+      "id": "terrorblade_lila_ext",
+      "name": "Terrorblade lila ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21117598,
+      "sha256": "0a85a2efeb717660822ef8a6472a2052d148d3b6c5fb90140b42d99b18135a73",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_lila_ext-a7237bc1.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_lila_ext/20261003_153214_Terrorblade.lila.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_lila_ext/20261003_160139_Terrorblade.lila.ext.zip",
+      "publishedAt": "2026-10-03T19:32:15+00:00"
+    },
+    {
+      "id": "terrorblade_blanco_ext",
+      "name": "Terrorblade blanco ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21245117,
+      "sha256": "fdd426a53e6889a72d28fa7ae819fdfe9f70c3d7e8fcd58181a7f9f3ad8678d3",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_blanco_ext-27e084dd.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_blanco_ext/20261003_153220_Terrorblade.blanco.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_blanco_ext/20261003_160143_Terrorblade.blanco.ext.zip",
+      "publishedAt": "2026-10-03T19:32:21+00:00"
+    },
+    {
+      "id": "terrorblade_amarillo_ext",
+      "name": "Terrorblade amarillo ext",
+      "kind": "hero",
+      "hero": "npc_dota_hero_terrorblade",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21143997,
+      "sha256": "b30b79e239af0215b4d8cfbf0f0068275076e8c615ce6f68cdcc1c36c060d49b",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/terrorblade_amarillo_ext-250263be.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_amarillo_ext/20261003_153225_Terrorblade.amarillo.ext.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_terrorblade_amarillo_ext/20261003_160147_Terrorblade.amarillo.ext.zip",
+      "publishedAt": "2026-10-03T19:32:26+00:00"
+    },
+    {
+      "id": "techies_arcano_base",
+      "name": "Techies  arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_techies",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 15589911,
+      "sha256": "1de8a323502494109ff594e2382d4b410b7755065092cca8d3fc8448d6827813",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/techies_arcano_base-4da33414.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_techies__arcano_base/20261003_153230_Techies.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_techies__arcano_base/20261003_160152_Techies.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:32:31+00:00"
+    },
+    {
+      "id": "spectre_arcano_base",
+      "name": "Spectre  arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_spectre",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21693313,
+      "sha256": "bb2f7b9d0c21ca0fd3201d393ff3363e4ea59fa09b9884414f2888bec7649bba",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/spectre_arcano_base-4ff05734.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_spectre__arcano_base/20261003_153235_Spectre.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_spectre__arcano_base/20261003_160155_Spectre.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:32:35+00:00"
+    },
+    {
+      "id": "skywrath_mage_arcano_base",
+      "name": "Skywrath Mage  arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_skywrath_mage",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 44863521,
+      "sha256": "8cf7c1f978edd1ff94b1cecd49739dc4b67723e9aa5293dab57be8027fae0bdb",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/skywrath_mage_arcano_base-ae3dd788.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_skywrath_mage__arcano_base/20261003_153240_Skywrath.Mage.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_skywrath_mage__arcano_base/20261003_160159_Skywrath.Mage.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:32:40+00:00"
+    },
+    {
+      "id": "shadow_fiend_arcano_base",
+      "name": "shadow fiend  arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_nevermore",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 14854986,
+      "sha256": "c63acc42d18c5cb716348d806a257078a6fd5ca3dfcf981534922ea96dd64e75",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/shadow_fiend_arcano_base-ac2b142b.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_shadow_fiend__arcano_base/20261003_153248_shadow.fiend.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_shadow_fiend__arcano_base/20261003_160207_shadow.fiend.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:32:49+00:00"
+    },
+    {
+      "id": "rubick_arcano_base",
+      "name": "Rubick arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_rubick",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 17860158,
+      "sha256": "72d800a5c27797ef4d6ecafe81be69d3bdec882910b72123b6bad041ffbe6319",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/rubick_arcano_base-d4d16f5b.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_rubick_arcano_base/20261003_153252_Rubick.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_rubick_arcano_base/20261003_160210_Rubick.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:32:53+00:00"
+    },
+    {
+      "id": "razor_arcano_base_azul",
+      "name": "Razor arcano base azul",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_razor",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 14292020,
+      "sha256": "1fab1baf010b0e52ffc0c6bd5d3e6a56ec85b2c7e5696dfd6bba2ed4bfc1f847",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/razor_arcano_base_azul-e6d240fc.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_razor_arcano_base_azul/20261003_153257_Razor.arcano.base.azul.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_razor_arcano_base_azul/20261003_160214_Razor.arcano.base.azul.zip",
+      "publishedAt": "2026-10-03T19:32:58+00:00"
+    },
+    {
+      "id": "queenofpain_arcano_base_rojo",
+      "name": "Queenofpain arcano base rojo",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_queenofpain",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 25093054,
+      "sha256": "c3dae4347f64ca39ce8e2e265e587a0c7f55eb82562d6da47fbc3b6b54e83c4b",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/queenofpain_arcano_base_rojo-00b35d12.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_queenofpain_arcano_base_rojo/20261003_153301_Queenofpain.arcano.base.rojo.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_queenofpain_arcano_base_rojo/20261003_160217_Queenofpain.arcano.base.rojo.zip",
+      "publishedAt": "2026-10-03T19:33:02+00:00"
+    },
+    {
+      "id": "pudge_arcano_base_rojo",
+      "name": "Pudge arcano base rojo",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_pudge",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.1",
+      "size": 28822029,
+      "sha256": "1fb4b9680596d6971cb7feb3089281f02b95e793562312153f35901f3b03453b",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/pudge_arcano_base_rojo-d572ff4a.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_arcano_base_rojo/20261003_153307_Pudge.arcano.base.rojo.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_arcano_base_rojo/20261003_160221_Pudge.arcano.base.rojo.zip",
+      "publishedAt": "2026-10-03T19:33:07+00:00"
+    },
+    {
+      "id": "phantom_assassin_arcano_lvl_3_base",
+      "name": "Phantom Assassin arcano lvl 3 base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_phantom_assassin",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.1",
+      "size": 7682866,
+      "sha256": "b6e40d2a03fab2d041041909c2b4e18721ae8a689eb78683b14875f1d93ceb23",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/phantom_assassin_arcano_lvl_3_base-04255c9e.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_assassin_arcano_lvl_3_base/20261003_153313_Phantom.Assassin.arcano.lvl.3.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_assassin_arcano_lvl_3_base/20261003_160227_Phantom.Assassin.arcano.lvl.3.base.zip",
+      "publishedAt": "2026-10-03T19:33:14+00:00"
+    },
+    {
+      "id": "ogre_magi_arcano_base",
+      "name": "Ogre Magi arcano base",
+      "description": "arcano base solo para poder mixear a gusto",
+      "kind": "hero",
+      "hero": "npc_dota_hero_ogre_magi",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.1",
+      "size": 51658422,
+      "sha256": "50995061a3a708193f30f8a75d0c6d3bf22d457d9d44dfcf2a36b66038e6aaf3",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/ogre_magi_arcano_base-40099ad6.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_ogre_magi_arcano_base/20261003_153316_Ogre.Magi.arcano.base.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_ogre_magi_arcano_base/20261003_160229_Ogre.Magi.arcano.base.zip",
+      "publishedAt": "2026-10-03T19:33:17+00:00"
+    },
+    {
+      "id": "skywrath_mage_arcano_base_alt",
+      "name": "Skywrath Mage arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_skywrath_mage",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 44509787,
+      "sha256": "5c889e6e7f4e7440be2caaee9a8816b665615c629c8c0de9049b8db635e98329",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/skywrath_mage_arcano_base_alt-713ae9ce.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_skywrath_mage_arcano_base_alt/20261003_190518_Skywrath.Mage.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_skywrath_mage_arcano_base_alt/20261003_190518_Skywrath.Mage.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:05:18+00:00"
+    },
+    {
+      "id": "spectre_arcano_base_alt",
+      "name": "Spectre arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_spectre",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21129421,
+      "sha256": "89a207843d6f0edba2e4e534348f8c9332b55583980714081104a27d847eb82d",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/spectre_arcano_base_alt-de070829.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_spectre_arcano_base_alt/20261003_190527_Spectre.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_spectre_arcano_base_alt/20261003_190527_Spectre.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:05:28+00:00"
+    },
+    {
+      "id": "windrunner_arcano_base_alt",
+      "name": "Windrunner arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_windrunner",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 25703177,
+      "sha256": "36174eaac3ba1fb48d6858f25954f25e6f74545eb2a42b8ccd9fff29b1498aa9",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/windrunner_arcano_base_alt-2f3b34f1.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_windrunner_arcano_base_alt/20261003_190533_Windrunner.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_windrunner_arcano_base_alt/20261003_190533_Windrunner.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:05:34+00:00"
+    },
+    {
+      "id": "wk_arcano_base_alt",
+      "name": "wk arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_skeleton_king",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 9845313,
+      "sha256": "9bb7b0562e291e995cb34dda7767d848d21b852163dab2516fbaecdfabf37495",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/wk_arcano_base_alt-d42c8428.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_wk_arcano_base_alt/20261003_190539_wk.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_wk_arcano_base_alt/20261003_190539_wk.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:05:40+00:00"
+    },
+    {
+      "id": "drow_arcano_base_alt",
+      "name": "Drow arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_drow_ranger",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 81699893,
+      "sha256": "c60d6bb9d6e0adf6031a8a496ff50cd9a5585ef6e566e8e4662e2f6e58ec2112",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/drow_arcano_base_alt-4c6d00ab.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_drow_arcano_base_alt/20261003_190543_Drow.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_drow_arcano_base_alt/20261003_190543_Drow.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:05:43+00:00"
+    },
+    {
+      "id": "earthshaker_arcano_base_alt",
+      "name": "Earthshaker arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_earthshaker",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 26249092,
+      "sha256": "e6d6aec29e38e3fdb40e62d560550da925018606649424b79583ed4fd0a86f9e",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/earthshaker_arcano_base_alt-b63e1a61.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_earthshaker_arcano_base_alt/20261003_190557_Earthshaker.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_earthshaker_arcano_base_alt/20261003_190557_Earthshaker.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:05:58+00:00"
+    },
+    {
+      "id": "faceless_void_arcano_base_alt",
+      "name": "Faceless Void arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_faceless_void",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 22713491,
+      "sha256": "ed8c953c7621cd14728e1e1e96a31108a616a3f660a50dc5231524777b3be1cc",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/faceless_void_arcano_base_alt-5acfd953.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_faceless_void_arcano_base_alt/20261003_190604_Faceless.Void.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_faceless_void_arcano_base_alt/20261003_190604_Faceless.Void.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:06:04+00:00"
+    },
+    {
+      "id": "juggernaut_arcano_base_alt",
+      "name": "Juggernaut arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_juggernaut",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 14369851,
+      "sha256": "98bc3f47e94c02d6aa7ce36555505ae375b34092f1233ba21ed32e6ef7d2f383",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/juggernaut_arcano_base_alt-bad23f1c.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_juggernaut_arcano_base_alt/20261003_190609_Juggernaut.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_juggernaut_arcano_base_alt/20261003_190609_Juggernaut.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:06:10+00:00"
+    },
+    {
+      "id": "ogre_magi_arcano_base_alt",
+      "name": "Ogre Magi arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_ogre_magi",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 51682097,
+      "sha256": "345af142f70dd8c0f7815e32a01e45f28b1df7604d9a020454845c54eb16e911",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/ogre_magi_arcano_base_alt-eae96520.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_ogre_magi_arcano_base_alt/20261003_190613_Ogre.Magi.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_ogre_magi_arcano_base_alt/20261003_190613_Ogre.Magi.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:06:14+00:00"
+    },
+    {
+      "id": "phantom_assassin_arcano_base_alt",
+      "name": "Phantom Assassin arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_phantom_assassin",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 7507131,
+      "sha256": "f4af1f75c1f9742f27265684c9a72630fdb151354ae0ebe59e07bda2dfceeec9",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/phantom_assassin_arcano_base_alt-9ca3d055.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_assassin_arcano_base_alt/20261003_190623_Phantom.Assassin.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_assassin_arcano_base_alt/20261003_190623_Phantom.Assassin.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:06:24+00:00"
+    },
+    {
+      "id": "pudge_arcano_base_alt",
+      "name": "Pudge arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_pudge",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 29035825,
+      "sha256": "baf1b47e0e713b42a55ac5216fcbf71bf3523b8ed7f614bf96afc07583146898",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/pudge_arcano_base_alt-091ed158.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_arcano_base_alt/20261003_190627_Pudge.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_arcano_base_alt/20261003_190627_Pudge.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:06:27+00:00"
+    },
+    {
+      "id": "queenofpain_arcano_base_alt",
+      "name": "Queenofpain arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_queenofpain",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 24929159,
+      "sha256": "a7f258c2bc4d4d5c752388987e0834def968ff3d40dbf99f64a9a4d8c4ba0b64",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/queenofpain_arcano_base_alt-276baab5.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_queenofpain_arcano_base_alt/20261003_190634_Queenofpain.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_queenofpain_arcano_base_alt/20261003_190634_Queenofpain.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:06:34+00:00"
+    },
+    {
+      "id": "razor_arcano_base_alt",
+      "name": "Razor arcano base alt",
+      "kind": "hero",
+      "hero": "npc_dota_hero_razor",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 14484228,
+      "sha256": "2433657940bb9e70716edfca778e038b9836566d88cab36bbed18efbb0e9b64d",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/razor_arcano_base_alt-9a372a25.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_razor_arcano_base_alt/20261003_190640_Razor.arcano.base.alt.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_razor_arcano_base_alt/20261003_190640_Razor.arcano.base.alt.zip",
+      "publishedAt": "2026-10-03T23:06:40+00:00"
+    },
+    {
+      "id": "witchdoctor_monito",
+      "name": "Witchdoctor monito",
+      "kind": "hero",
+      "hero": "npc_dota_hero_witch_doctor",
+      "tags": [],
+      "version": "1.0",
+      "size": 13792889,
+      "sha256": "cfbcc2d358f4ef9188a5bdb29d029e723f76d16b50d02b1945b6f0344091a923",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/witchdoctor_monito-7f96f83d.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_witchdoctor_monito/20261008_015743_Witchdoctor.monito.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_witchdoctor_monito/20261008_015743_Witchdoctor.monito.zip",
+      "publishedAt": "2026-10-08T03:34:17+00:00"
+    },
+    {
+      "id": "earth_spirit_green",
+      "name": "Earth Spirit green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_earth_spirit",
+      "tags": [],
+      "version": "1.0",
+      "size": 16566683,
+      "sha256": "a45776fd7048b9cfe136519dba1752fc3856d4e450dde91a0c9a968a2c9919fc",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/earth_spirit_green-9cfe4040.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_earth_spirit_green/20261008_015728_Earth.Spirit.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_earth_spirit_green/20261008_015728_Earth.Spirit.green.zip",
+      "publishedAt": "2026-10-08T05:57:29+00:00"
+    },
+    {
+      "id": "drow_verde_sylvana",
+      "name": "Drow verde sylvana",
+      "kind": "hero",
+      "hero": "npc_dota_hero_drow_ranger",
+      "tags": [],
+      "version": "1.0",
+      "size": 11549884,
+      "sha256": "763d969d57bf231c65697ca3b4303cecca9050e4f3a630c4673653bb65a797c8",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/drow_verde_sylvana-20eb39b0.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_drow_verde_sylvana/20261008_015734_Drow.verde.sylvana.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_drow_verde_sylvana/20261008_015734_Drow.verde.sylvana.zip",
+      "publishedAt": "2026-10-08T05:57:35+00:00"
+    },
+    {
+      "id": "antimage_green",
+      "name": "Antimage green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_antimage",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 15426556,
+      "sha256": "9c39e4c9fe6e56d59366c5c8d987f763b981006704ffd4af36f61d740fd0d84c",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/antimage_green-db29a3a3.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_antimage_green/20261008_015738_Antimage.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_antimage_green/20261008_015738_Antimage.green.zip",
+      "publishedAt": "2026-10-08T05:57:39+00:00"
+    },
+    {
+      "id": "weaver_green",
+      "name": "Weaver green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_weaver",
+      "creator": "defiree",
+      "tags": [],
+      "version": "1.0",
+      "size": 15722793,
+      "sha256": "549218ae445c6ac801bfa3818e5f7723e04af2ef3fcf8eb93dca13fe27514d7e",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/weaver_green-3233b495.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_weaver_green/20261008_015746_Weaver.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_weaver_green/20261008_015746_Weaver.green.zip",
+      "publishedAt": "2026-10-08T05:57:47+00:00"
+    },
+    {
+      "id": "timber_green",
+      "name": "timber green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_shredder",
+      "creator": "defiree",
+      "tags": [],
+      "version": "1.0",
+      "size": 19655185,
+      "sha256": "b3e6dd1abdfb43563556104be07b30418abe735c8be98d53f4c7a1968e234d17",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/timber_green-dca6a516.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_timber_green/20261008_015751_timber.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_timber_green/20261008_015751_timber.green.zip",
+      "publishedAt": "2026-10-08T05:57:52+00:00"
+    },
+    {
+      "id": "spectre_green",
+      "name": "Spectre green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_spectre",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 9875747,
+      "sha256": "2dd1305e304220a96744e7ffaccd8edee9608fad8e9cb9a24bb4db3b842f28dd",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/spectre_green-a28029fe.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_spectre_green/20261008_015756_Spectre.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_spectre_green/20261008_015756_Spectre.green.zip",
+      "publishedAt": "2026-10-08T05:57:57+00:00"
+    },
+    {
+      "id": "slark_green",
+      "name": "Slark green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_slark",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 15547030,
+      "sha256": "a0817d49435695acd5f9a75701471c2299dccdc29e4f214bce4cbf5141af3343",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/slark_green-303d9bf0.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slark_green/20261008_015800_Slark.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slark_green/20261008_015800_Slark.green.zip",
+      "publishedAt": "2026-10-08T05:58:01+00:00"
+    },
+    {
+      "id": "siren_green",
+      "name": "Siren green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_naga_siren",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 12518081,
+      "sha256": "2130ba8774b3ed4d01f9e8ae41de051b1023546248e866bd4ff477df3737f809",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/siren_green-c7c7893a.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_siren_green/20261008_015805_Siren.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_siren_green/20261008_015805_Siren.green.zip",
+      "publishedAt": "2026-10-08T05:58:06+00:00"
+    },
+    {
+      "id": "shadow_fiend_verde",
+      "name": "shadow fiend verde",
+      "kind": "hero",
+      "hero": "npc_dota_hero_nevermore",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 13382178,
+      "sha256": "c36c6321d777950c6114eccdab7609e81085c7b693b321784bf0e02d078050ee",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/shadow_fiend_verde-565ec527.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_shadow_fiend_verde/20261008_015809_shadow.fiend.verde.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_shadow_fiend_verde/20261008_015809_shadow.fiend.verde.zip",
+      "publishedAt": "2026-10-08T05:58:10+00:00"
+    },
+    {
+      "id": "morphling",
+      "name": "Morphling",
+      "kind": "hero",
+      "hero": "npc_dota_hero_morphling",
+      "tags": [],
+      "version": "1.0",
+      "size": 7976324,
+      "sha256": "4a93cdd5058dc580d0c437c7d3d5ac2117197cea8601395180cd33ee865fbf49",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/morphling-fe861da5.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_morphling/20261008_015813_Morphling.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_morphling/20261008_015813_Morphling.zip",
+      "publishedAt": "2026-10-08T05:58:14+00:00"
+    },
+    {
+      "id": "monkey_king_green",
+      "name": "Monkey King green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_monkey_king",
+      "tags": [],
+      "version": "1.0",
+      "size": 41523445,
+      "sha256": "d3e2c3cf98cd0b99d1b1fba5773bab3bafdf0a0b4afec5a61150c65f1e41487a",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/monkey_king_green-e079fb60.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_monkey_king_green/20261008_015817_Monkey.King.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_monkey_king_green/20261008_015817_Monkey.King.green.zip",
+      "publishedAt": "2026-10-08T05:58:18+00:00"
+    },
+    {
+      "id": "meepo_verde",
+      "name": "Meepo verde",
+      "kind": "hero",
+      "hero": "npc_dota_hero_meepo",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 13293186,
+      "sha256": "60c7505dc05e2579d03770f4c90d6e328793e91229b1d49e20db1fef502f3cd0",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/meepo_verde-aee8c340.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_meepo_verde/20261008_015826_Meepo.verde.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_meepo_verde/20261008_015826_Meepo.verde.zip",
+      "publishedAt": "2026-10-08T05:58:27+00:00"
+    },
+    {
+      "id": "kunkka_verde",
+      "name": "Kunkka verde",
+      "kind": "hero",
+      "hero": "npc_dota_hero_kunkka",
+      "tags": [],
+      "version": "1.0",
+      "size": 6893119,
+      "sha256": "dd20c475d187c7bd17aea901057fc71615bb700218de06ef60bbacac7233cac1",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/kunkka_verde-11fc73ac.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_kunkka_verde/20261008_015830_Kunkka.verde.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_kunkka_verde/20261008_015830_Kunkka.verde.zip",
+      "publishedAt": "2026-10-08T05:58:31+00:00"
+    },
+    {
+      "id": "juggernaut_green_rubick",
+      "name": "Juggernaut green rubick",
+      "kind": "hero",
+      "hero": "npc_dota_hero_juggernaut",
+      "tags": [],
+      "version": "1.0",
+      "size": 29871496,
+      "sha256": "ef275d4398e9574ab9d7e06bdb14b56faba56e8b7146265f8943743065b5d956",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/juggernaut_green_rubick-fd0e7493.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_juggernaut_green_rubick/20261008_015834_Juggernaut.green.rubick.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_juggernaut_green_rubick/20261008_015834_Juggernaut.green.rubick.zip",
+      "publishedAt": "2026-10-08T05:58:34+00:00"
+    },
+    {
+      "id": "io_mexico",
+      "name": "Io mexico",
+      "kind": "hero",
+      "hero": "npc_dota_hero_wisp",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 94918243,
+      "sha256": "764572c849a87a2cd35fa8a9113c9cd5648403eeb7888f9be8b3023724b00fa1",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/io_mexico-7fca9020.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_io_mexico/20261008_015840_Io.mexico.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_io_mexico/20261008_015840_Io.mexico.zip",
+      "publishedAt": "2026-10-08T05:58:41+00:00"
+    },
+    {
+      "id": "invoker_green_muerte",
+      "name": "invoker green muerte",
+      "kind": "hero",
+      "hero": "npc_dota_hero_invoker",
+      "creator": "defiree",
+      "tags": [],
+      "version": "1.0",
+      "size": 24279597,
+      "sha256": "ef04431a179f846cd18418483f88cd749740a1ffa7b827b84cc83f476ab30448",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/invoker_green_muerte-0624662e.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_invoker_green_muerte/20261008_015858_invoker.green.muerte.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_invoker_green_muerte/20261008_015858_invoker.green.muerte.zip",
+      "publishedAt": "2026-10-08T05:58:59+00:00"
+    },
+    {
+      "id": "ember_spirit_green",
+      "name": "Ember Spirit green",
+      "kind": "hero",
+      "hero": "npc_dota_hero_ember_spirit",
+      "tags": [],
+      "version": "1.0",
+      "size": 16126596,
+      "sha256": "d685a5edd1ae42930e6e881c21eaedef13c09b25af0f1a2b2d64495895cf6454",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/ember_spirit_green-3907874f.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_ember_spirit_green/20261008_015904_Ember.Spirit.green.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_ember_spirit_green/20261008_015904_Ember.Spirit.green.zip",
+      "publishedAt": "2026-10-08T05:59:05+00:00"
+    },
+    {
+      "id": "batrider_chubzarik_prime",
+      "name": "Batrider Chubzarik Prime",
+      "kind": "hero",
+      "hero": "npc_dota_hero_batrider",
+      "tags": [],
+      "version": "1.0",
+      "size": 16110137,
+      "sha256": "a63ae26b0c5cf5b63319d09d61d036dbf4e64e6466592dfd761dae4106e8a158",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/batrider_chubzarik_prime-83934834.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_batrider_chubzarik_prime/20261008_134635_Batrider.Chubzarik.Prime.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_batrider_chubzarik_prime/20261008_134635_Batrider.Chubzarik.Prime.zip",
+      "publishedAt": "2026-10-08T17:46:36+00:00"
+    },
+    {
+      "id": "dazzle_graveman",
+      "name": "Dazzle Graveman",
+      "kind": "hero",
+      "hero": "npc_dota_hero_dazzle",
+      "tags": [],
+      "version": "1.0",
+      "size": 6286393,
+      "sha256": "e2f6b9687f092248414c6bbeb724d379bc6dd2f67de07b62f1abd5ec037f8831",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/dazzle_graveman-5b3a8dd4.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_dazzle_graveman/20261008_134641_Dazzle.Graveman.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_dazzle_graveman/20261008_134641_Dazzle.Graveman.zip",
+      "publishedAt": "2026-10-08T17:46:42+00:00"
+    },
+    {
+      "id": "legion_commander_diretide",
+      "name": "Legion Commander Diretide",
+      "kind": "hero",
+      "hero": "npc_dota_hero_legion_commander",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 7834891,
+      "sha256": "605017217d66da729b193b8a1543a5f2490f76cd4e5062d2f8f409c9470b6cb9",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/legion_commander_diretide-e7364ceb.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_legion_commander_diretide/20261008_134645_Legion.Commander.Diretide.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_legion_commander_diretide/20261008_134645_Legion.Commander.Diretide.zip",
+      "publishedAt": "2026-10-08T17:46:45+00:00"
+    },
+    {
+      "id": "pudge_arcana_diretide",
+      "name": "Pudge Arcana Diretide",
+      "kind": "hero",
+      "hero": "npc_dota_hero_pudge",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 21101695,
+      "sha256": "b6d255344a6ed2c8b377e4224e4bcf0f30372333340461506efeeb7dc87a8c90",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/pudge_arcana_diretide-4e4a3fba.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_arcana_diretide/20261008_134648_Pudge.Arcana.Diretide.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_pudge_arcana_diretide/20261008_134648_Pudge.Arcana.Diretide.zip",
+      "publishedAt": "2026-10-08T17:46:49+00:00"
+    },
+    {
+      "id": "slardar_diretide_shimmer",
+      "name": "Slardar Diretide Shimmer",
+      "kind": "hero",
+      "hero": "npc_dota_hero_slardar",
+      "tags": [],
+      "version": "1.0",
+      "size": 8580560,
+      "sha256": "b4c0fecb498980c14326d40d2f0fbed7366397f5652772e4527077363587bba7",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/slardar_diretide_shimmer-8235d2e5.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slardar_diretide_shimmer/20261008_134654_Slardar.Diretide.Shimmer.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slardar_diretide_shimmer/20261008_134654_Slardar.Diretide.Shimmer.zip",
+      "publishedAt": "2026-10-08T17:46:55+00:00"
+    },
+    {
+      "id": "treant_protector_diretide",
+      "name": "Treant Protector Diretide",
+      "kind": "hero",
+      "hero": "npc_dota_hero_treant",
+      "tags": [],
+      "version": "1.0",
+      "size": 6652520,
+      "sha256": "aa274429d8e9f67152b205b10eaf1e3168bfd245cea17da202584fb73eabf054",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/treant_protector_diretide-a10bda1e.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_treant_protector_diretide/20261008_134658_Treant.Protector.Diretide.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_treant_protector_diretide/20261008_134658_Treant.Protector.Diretide.zip",
+      "publishedAt": "2026-10-08T17:46:59+00:00"
+    },
+    {
+      "id": "venge_imperia_arcana",
+      "name": "venge imperia arcana",
+      "kind": "hero",
+      "hero": "npc_dota_hero_vengefulspirit",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 11672682,
+      "sha256": "fd4794db6206f0289cf570156705e83d55d1f8a7057b8381b2bb880bf5a58831",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/venge_imperia_arcana-bf33f18a.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_venge_imperia_arcana/20261008_134701_venge.imperia.arcana.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_venge_imperia_arcana/20261008_134701_venge.imperia.arcana.zip",
+      "publishedAt": "2026-10-08T17:47:02+00:00"
+    },
+    {
+      "id": "mix_polys",
+      "name": "mix polys",
+      "kind": "trees",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 5615058,
+      "sha256": "a9ffe8bafcb783f8bbcb415a7d1074cdc83a19e9282010574bc18819df3c90d2",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/mix_polys-73d7f72a.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_mix_polys/20261008_201355_mix.polys.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_mix_polys/20261008_201355_mix.polys.zip",
+      "publishedAt": "2026-10-09T00:13:55+00:00"
+    },
+    {
+      "id": "algas",
+      "name": "algas",
+      "kind": "trees",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 1091660,
+      "sha256": "40e16c2716d08eb0d76315f5059833d70281e54c6609c57c5a58ccf0e4a6392f",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/algas-1280364d.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_algas/20261008_201359_algas.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_algas/20261008_201359_algas.zip",
+      "publishedAt": "2026-10-09T00:13:59+00:00"
+    },
+    {
+      "id": "arbustos_tree",
+      "name": "arbustos tree",
+      "kind": "trees",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 968861,
+      "sha256": "3774f21dfaa51e58992ea6990c8697f87d33fe0c0ba8f1c2c642ad6fa311f7d2",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/arbustos_tree-2724b1c4.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_arbustos_tree/20261008_201401_arbustos.tree.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_arbustos_tree/20261008_201401_arbustos.tree.zip",
+      "publishedAt": "2026-10-09T00:14:01+00:00"
+    },
+    {
+      "id": "calabazas",
+      "name": "calabazas",
+      "kind": "trees",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 2341188,
+      "sha256": "607bfd2f345ce84329f953aa7da77b88f436158ab1ac07e28ef2bc498bba9970",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/calabazas-f466e35c.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_calabazas/20261008_201403_calabazas.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_calabazas/20261008_201403_calabazas.zip",
+      "publishedAt": "2026-10-09T00:14:04+00:00"
+    },
+    {
+      "id": "carton_trees",
+      "name": "carton trees",
+      "kind": "trees",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 1288309,
+      "sha256": "ebf0e81bc0d419c5d1e31500b2cdffbfcbd532482ca1a930caad5072a25e367c",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/carton_trees-b6a6f886.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_carton_trees/20261008_201405_carton.trees.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_carton_trees/20261008_201405_carton.trees.zip",
+      "publishedAt": "2026-10-09T00:14:06+00:00"
+    },
+    {
+      "id": "cone_trees",
+      "name": "cone trees",
+      "kind": "trees",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 1119215,
+      "sha256": "a7252ec6e41142e4cf7573f10df48da08b05c5700dbcf8adc1268cfbce844791",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/cone_trees-1c4526f4.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_cone_trees/20261008_201408_cone.trees.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_cone_trees/20261008_201408_cone.trees.zip",
+      "publishedAt": "2026-10-09T00:14:08+00:00"
+    },
+    {
+      "id": "dark_poly_terreno",
+      "name": "dark poly terreno",
+      "kind": "terrain",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 37066120,
+      "sha256": "1383bddeb7b2e1de9305e2fabdb41b49a7ec4b6e97e4012afebc26221c77b85e",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/dark_poly_terreno-48767f30.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_dark_poly_terreno/20261008_201410_dark.poly.terreno.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_dark_poly_terreno/20261008_201410_dark.poly.terreno.zip",
+      "publishedAt": "2026-10-09T00:14:11+00:00"
+    },
+    {
+      "id": "low_poly_terrain",
+      "name": "low poly terrain",
+      "kind": "terrain",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 10815486,
+      "sha256": "19a208dea7f86b487afa765332330de58174a4e603c9b106221af32281fabe35",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/low_poly_terrain-27537f1b.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_low_poly_terrain/20261008_201419_low.poly.terrain.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_low_poly_terrain/20261008_201419_low.poly.terrain.zip",
+      "publishedAt": "2026-10-09T00:14:20+00:00"
+    },
+    {
+      "id": "low_polys_trees_v1",
+      "name": "low polys trees v1",
+      "kind": "trees",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 1213825,
+      "sha256": "926e1151fe8283a267d1f34be527401971762aebee9edba7951c46735778cafd",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/low_polys_trees_v1-f853afae.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_low_polys_trees_v1/20261008_201424_low.polys.trees.v1.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_low_polys_trees_v1/20261008_201424_low.polys.trees.v1.zip",
+      "publishedAt": "2026-10-09T00:14:24+00:00"
+    },
+    {
+      "id": "tidehunter_vetmo_gargantuar",
+      "name": "Tidehunter Vetmo gargantuar",
+      "kind": "hero",
+      "hero": "npc_dota_hero_tidehunter",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 29602801,
+      "sha256": "5c5bd2dea9d21c07ccd5645045acddc238dfef9f1b2654b588745abc2eb39386",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/tidehunter_vetmo_gargantuar-38981258.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_vetmo_gargantuar/20261012_162454_Tidehunter.Vetmo.gargantuar.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_vetmo_gargantuar/20261012_162454_Tidehunter.Vetmo.gargantuar.zip",
+      "publishedAt": "2026-10-12T20:24:55+00:00"
+    },
+    {
+      "id": "tidehunter_hammer_of_maeldrawn_martillo",
+      "name": "Tidehunter Hammer Of Maeldrawn martillo",
+      "kind": "hero",
+      "hero": "npc_dota_hero_tidehunter",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 5354882,
+      "sha256": "1c76c2282da287566b55b608d5909cda3f0a7077f0ef7b86ec3e274b559b627d",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/tidehunter_hammer_of_maeldrawn_martillo-69c99344.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_hammer_of_maeldrawn_martillo/20261012_162502_Tidehunter.Hammer.Of.Maeldrawn.martillo.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_hammer_of_maeldrawn_martillo/20261012_162502_Tidehunter.Hammer.Of.Maeldrawn.martillo.zip",
+      "publishedAt": "2026-10-12T20:25:03+00:00"
+    },
+    {
+      "id": "tidehunter_maw_of_megalodon_blanco",
+      "name": "Tidehunter Maw Of Megalodon blanco",
+      "kind": "hero",
+      "hero": "npc_dota_hero_tidehunter",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 6448635,
+      "sha256": "9045bdb48c8611865bd05642d402efb884a4c2ed2176980181a4183808924eb9",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/tidehunter_maw_of_megalodon_blanco-b48641a9.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_maw_of_megalodon_blanco/20261012_162506_Tidehunter.Maw.Of.Megalodon.blanco.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_maw_of_megalodon_blanco/20261012_162506_Tidehunter.Maw.Of.Megalodon.blanco.zip",
+      "publishedAt": "2026-10-12T20:25:07+00:00"
+    },
+    {
+      "id": "tidehunter_unfathomable_hunger_verde",
+      "name": "Tidehunter Unfathomable Hunger verde",
+      "kind": "hero",
+      "hero": "npc_dota_hero_tidehunter",
+      "tags": [
+        "arcana"
+      ],
+      "version": "1.0",
+      "size": 6614322,
+      "sha256": "2e95c57f7105551cf7ceea4064590b35c42e1a27e355cd83a8895c8aa977d658",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/tidehunter_unfathomable_hunger_verde-9918e365.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_unfathomable_hunger_verde/20261012_162510_Tidehunter.Unfathomable.Hunger.verde.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_tidehunter_unfathomable_hunger_verde/20261012_162510_Tidehunter.Unfathomable.Hunger.verde.zip",
+      "publishedAt": "2026-10-12T20:25:10+00:00"
+    },
+    {
+      "id": "creeps_dire_warcraft_3",
+      "name": "creeps dire warcraft 3",
+      "kind": "creeps",
+      "tags": [],
+      "version": "1.0",
+      "size": 24131254,
+      "sha256": "3cd12798391ce535ba58bc98be30d1aba1659c1eff4c2db74313d635828d8db9",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/creeps_dire_warcraft_3-6da90594.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_creeps_dire_warcraft_3/20261109_025349_creeps.dire.warcraft.3.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_creeps_dire_warcraft_3/20261109_025349_creeps.dire.warcraft.3.zip",
+      "publishedAt": "2026-11-09T06:53:55+00:00"
+    },
+    {
+      "id": "crees_radiant_warcraft_3",
+      "name": "crees radiant warcraft 3",
+      "kind": "creeps",
+      "tags": [],
+      "version": "1.0",
+      "size": 36513522,
+      "sha256": "816132bee8db2e36d6da6bb7b7c2f916634083b1b926994bc8351957c03c55ff",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/crees_radiant_warcraft_3-7855c78b.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crees_radiant_warcraft_3/20261109_025406_crees.radiant.warcraft.3.jpg",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_crees_radiant_warcraft_3/20261109_025406_crees.radiant.warcraft.3.zip",
+      "publishedAt": "2026-11-09T06:54:06+00:00"
+    }
+  ]
+}
