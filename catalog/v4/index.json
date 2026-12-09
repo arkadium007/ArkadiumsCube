@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "generatedAt": "2026-12-01T21:09:20.1484977+00:00",
+  "generatedAt": "2026-12-09T04:57:01.8709482+00:00",
   "entries": [
     {
       "id": "queenofpain_purple",
@@ -1564,6 +1564,22 @@
       "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_sexy_megakills_1.0/sexy.megakills.png",
       "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_sexy_megakills_1.0/sexy.megakills.zip",
       "publishedAt": "2026-12-01T21:09:20.1484977+00:00"
+    },
+    {
+      "id": "slark_red_darkness",
+      "name": "slark red darkness",
+      "description": "slark rojito hecho por darkness",
+      "kind": "hero",
+      "hero": "npc_dota_hero_slark",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 6131884,
+      "sha256": "cd30a82a6a176f92de937a442cad6f43796a5dfa6d19307048d3e1972d57ef01",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/slark_red_darkness-7baaf151.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slark_red_darkness_1.0/slark.red.png",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slark_red_darkness_1.0/slark.red.zip",
+      "publishedAt": "2026-12-09T04:57:01.8709482+00:00"
     }
   ]
 }
