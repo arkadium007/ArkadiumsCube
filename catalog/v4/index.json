@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "generatedAt": "2026-12-09T04:57:01.8709482+00:00",
+  "generatedAt": "2026-12-09T05:42:14.951988+00:00",
   "entries": [
     {
       "id": "queenofpain_purple",
@@ -1580,6 +1580,22 @@
       "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slark_red_darkness_1.0/slark.red.png",
       "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_slark_red_darkness_1.0/slark.red.zip",
       "publishedAt": "2026-12-09T04:57:01.8709482+00:00"
+    },
+    {
+      "id": "necro_red",
+      "name": "necro red",
+      "description": "necro rojito hecho por darkness",
+      "kind": "hero",
+      "hero": "npc_dota_hero_necrolyte",
+      "creator": "darkness",
+      "tags": [],
+      "version": "1.0",
+      "size": 6439620,
+      "sha256": "37f8bf3966642d092389eec5c1eccb50057cb4f2016b66348da1b3d84d97ceee",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/necro_red-de80e065.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_necro_red_1.0/necro.red.png",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_necro_red_1.0/necro.red.zip",
+      "publishedAt": "2026-12-09T05:42:14.951988+00:00"
     }
   ]
 }
