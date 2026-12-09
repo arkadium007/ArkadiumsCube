@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "generatedAt": "2026-12-09T05:42:14.951988+00:00",
+  "generatedAt": "2026-12-09T05:42:27.1317726+00:00",
   "entries": [
     {
       "id": "queenofpain_purple",
@@ -1596,6 +1596,22 @@
       "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_necro_red_1.0/necro.red.png",
       "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_necro_red_1.0/necro.red.zip",
       "publishedAt": "2026-12-09T05:42:14.951988+00:00"
+    },
+    {
+      "id": "phantom_red",
+      "name": "phantom red",
+      "description": "phantom assassin hecha por defiree",
+      "kind": "hero",
+      "hero": "npc_dota_hero_phantom_assassin",
+      "creator": "defiree",
+      "tags": [],
+      "version": "1.0",
+      "size": 8466805,
+      "sha256": "f78ca8525107092dee3f19a61470c3a16b6d3330643a142e700d0c675bc5ab5f",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/phantom_red-986f38cf.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_red_1.0/phantom.red.png",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_red_1.0/phantom.red.zip",
+      "publishedAt": "2026-12-09T05:42:27.1317726+00:00"
     }
   ]
 }
