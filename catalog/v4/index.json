@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "generatedAt": "2026-12-09T05:42:27.1317726+00:00",
+  "generatedAt": "2026-12-14T16:29:57.6673755+00:00",
   "entries": [
     {
       "id": "queenofpain_purple",
@@ -1612,6 +1612,21 @@
       "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_red_1.0/phantom.red.png",
       "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_phantom_red_1.0/phantom.red.zip",
       "publishedAt": "2026-12-09T05:42:27.1317726+00:00"
+    },
+    {
+      "id": "bex_rojita",
+      "name": "bex rojita",
+      "description": "bex rojita",
+      "kind": "hero",
+      "hero": "npc_dota_hero_bex",
+      "tags": [],
+      "version": "1.0",
+      "size": 885034,
+      "sha256": "123336a16b74405569bfca0b722e6cf420279c74d1b23eef4e0f686da9c80845",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/arkadium007/ArkadiumsCube@main/catalog/v4/thumbs/bex_rojita-ce830f72.webp",
+      "imageUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_bex_rojita_1.0/bex.rojita.png",
+      "downloadUrl": "https://github.com/arkadium007/ArkadiumsCube/releases/download/Release_bex_rojita_1.0/bex.rojita.zip",
+      "publishedAt": "2026-12-14T16:29:51.5733921+00:00"
     }
   ]
 }
